@@ -33,6 +33,50 @@
                         <button class="lang-btn" :class="{'active-lang': newsLanguage == 'en'}" @click="newsLanguage = 'en'">English</button>
                     </div>
 
+                    <!-- News Card 13 — SC/16490 (26 October 2026) -->
+                    <div class="col-lg-12 mb-4">
+                        <div class="event-card-new">
+                            <div class="row">
+                                <div class="col-lg-3 col-md-4 mb-3">
+                                    <img src="../assets/images/newspaper.jpg" alt="UN SC/16490 Sanctions List">
+                                </div>
+                                <div class="col-lg-9 col-md-8">
+                                    <h5>26-OCTOBER-2026</h5>
+                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၂၆-၁၀-၂၀၂၆ ရက်နေ့တွင် <u>SC/16490</u> ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
+                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 26 October 2026 under <u>SC/16490</u> pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
+
+                                    <div class="d-flex gap-3 flex-wrap mt-3">
+                                        <a href="https://press.un.org/en/2026/sc16490.doc.htm" target="_blank" rel="noopener" class="read-more">
+                                            <i class="fa-solid fa-up-right-from-square me-2"></i>View UN Press Release
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- News Card 12 — SC/16488 (26 October 2026) -->
+                    <div class="col-lg-12 mb-4">
+                        <div class="event-card-new">
+                            <div class="row">
+                                <div class="col-lg-3 col-md-4 mb-3">
+                                    <img src="../assets/images/newspaper.jpg" alt="UN SC/16488 Sanctions List">
+                                </div>
+                                <div class="col-lg-9 col-md-8">
+                                    <h5>26-OCTOBER-2026</h5>
+                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၂၆-၁၀-၂၀၂၆ ရက်နေ့တွင် <u>SC/16488</u> ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
+                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 26 October 2026 under <u>SC/16488</u> pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
+
+                                    <div class="d-flex gap-3 flex-wrap mt-3">
+                                        <a href="https://press.un.org/en/2026/sc16488.doc.htm" target="_blank" rel="noopener" class="read-more">
+                                            <i class="fa-solid fa-up-right-from-square me-2"></i>View UN Press Release
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- News Card 11 — SC/16480 (15 October 2026) -->
                     <div class="col-lg-12 mb-4">
                         <div class="event-card-new">
@@ -42,8 +86,8 @@
                                 </div>
                                 <div class="col-lg-9 col-md-8">
                                     <h5>15-OCTOBER-2026</h5>
-                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၁၅-၁၀-၂၀၂၆ ရက်နေ့တွင် SC/16480 ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
-                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 15 October 2026 under SC/16480 pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
+                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၁၅-၁၀-၂၀၂၆ ရက်နေ့တွင် <u>SC/16480</u> ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
+                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 15 October 2026 under <u>SC/16480</u> pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
 
                                     <div class="d-flex gap-3 flex-wrap mt-3">
                                         <a href="https://press.un.org/en/2026/sc16480.doc.htm" target="_blank" rel="noopener" class="read-more">
@@ -64,8 +108,8 @@
                                 </div>
                                 <div class="col-lg-9 col-md-8">
                                     <h5>28-SEPTEMBER-2026</h5>
-                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၂၈-၉-၂၀၂၆ ရက်နေ့တွင် SC/16465 ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
-                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 28 September 2026 under SC/16465 pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
+                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၂၈-၉-၂၀၂၆ ရက်နေ့တွင် <u>SC/16465</u> ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
+                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 28 September 2026 under <u>SC/16465</u> pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
 
                                     <div class="d-flex gap-3 flex-wrap mt-3">
                                         <a href="https://press.un.org/en/2026/sc16465.doc.htm" target="_blank" rel="noopener" class="read-more">
@@ -86,8 +130,8 @@
                                 </div>
                                 <div class="col-lg-9 col-md-8">
                                     <h5>17-SEPTEMBER-2026</h5>
-                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇ နှင့် ၁၇၁၈ တို့ဖြင့် ၄-၉-၂၀၂၆ ရက်နေ့တွင် SC/16446 ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
-                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 4 September 2026 under SC/16446 pursuant to United Nations Security Council Resolutions 1267 and 1718.</h4>
+                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇ နှင့် ၁၇၁၈ တို့ဖြင့် ၄-၉-၂၀၂၆ ရက်နေ့တွင် <u>SC/16446</u> ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
+                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 4 September 2026 under <u>SC/16446</u> pursuant to United Nations Security Council Resolutions 1267 and 1718.</h4>
 
                                     <div class="d-flex gap-3 flex-wrap mt-3">
                                         <a href="https://press.un.org/en/2026/sc16446.doc.htm" target="_blank" rel="noopener" class="read-more">
@@ -108,8 +152,8 @@
                                 </div>
                                 <div class="col-lg-9 col-md-8">
                                     <h5>26-AUGUST-2026</h5>
-                                    <h4 v-if="newsLanguage == 'my'">မြန်မာနိုင်ငံစာရင်းကောင်စီ၏ UNSCR Sanction List (SC/16432 နှင့် SC/16433) နှင့်စပ်လျဉ်း၍ ၂၆-၈-၂၀၂၆ ရက်နေ့တွင် ထုတ်ပြန်ထားသည့် အသိပေးညွှန်ကြားချက်အား မျှဝေပါသည်။</h4>
-                                    <h4 v-if="newsLanguage == 'en'">Sharing the Myanmar Accountancy Council Notice issued on 26 August 2026 on UNSCR Sanctions List updates under SC/16432 and SC/16433.</h4>
+                                    <h4 v-if="newsLanguage == 'my'">မြန်မာနိုင်ငံစာရင်းကောင်စီ၏ UNSCR Sanction List (<u>SC/16432</u> နှင့် <u>SC/16433</u>) နှင့်စပ်လျဉ်း၍ ၂၆-၈-၂၀၂၆ ရက်နေ့တွင် ထုတ်ပြန်ထားသည့် အသိပေးညွှန်ကြားချက်အား မျှဝေပါသည်။</h4>
+                                    <h4 v-if="newsLanguage == 'en'">Sharing the Myanmar Accountancy Council Notice issued on 26 August 2026 on UNSCR Sanctions List updates under <u>SC/16432</u> and <u>SC/16433</u>.</h4>
 
                                     <div class="d-flex gap-3 flex-wrap mt-3">
                                         <a href="/downloads/SC-16432-33.pdf" target="_blank" rel="noopener noreferrer" class="read-more">
@@ -130,8 +174,8 @@
                                 </div>
                                 <div class="col-lg-9 col-md-8">
                                     <h5>18-AUGUST-2026</h5>
-                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၁၈-၈-၂၀၂၆ ရက်နေ့တွင် SC/16435 ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
-                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 18 August 2026 under SC/16435 pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
+                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၁၈-၈-၂၀၂၆ ရက်နေ့တွင် <u>SC/16435</u> ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
+                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 18 August 2026 under <u>SC/16435</u> pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
 
                                     <div class="d-flex gap-3 flex-wrap mt-3">
                                         <a href="https://press.un.org/en/2026/sc16435.doc.htm" target="_blank" rel="noopener" class="read-more">
@@ -152,8 +196,8 @@
                                 </div>
                                 <div class="col-lg-9 col-md-8">
                                     <h5>08-JULY-2026</h5>
-                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၈-၇-၂၀၂၆ ရက်နေ့တွင် SC/16407 ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
-                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 8 July 2026 under SC/16407 pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
+                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၈-၇-၂၀၂၆ ရက်နေ့တွင် <u>SC/16407</u> ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
+                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 8 July 2026 under <u>SC/16407</u> pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
 
                                     <div class="d-flex gap-3 flex-wrap mt-3">
                                         <a href="https://press.un.org/en/2026/sc16407.doc.htm" target="_blank" rel="noopener" class="read-more">
@@ -174,8 +218,8 @@
                                 </div>
                                 <div class="col-lg-9 col-md-8">
                                     <h5>21-MAY-2026</h5>
-                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၂၁-၅-၂၀၂၆ ရက်နေ့တွင် SC/16365 ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
-                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 21 May 2026 under SC/16365 pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
+                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၂၁-၅-၂၀၂၆ ရက်နေ့တွင် <u>SC/16365</u> ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
+                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 21 May 2026 under <u>SC/16365</u> pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
 
                                     <div class="d-flex gap-3 flex-wrap mt-3">
                                         <a href="https://press.un.org/en/2026/sc16365.doc.htm" target="_blank" rel="noopener" class="read-more">
@@ -196,8 +240,8 @@
                                 </div>
                                 <div class="col-lg-9 col-md-8">
                                     <h5>26-MARCH-2026</h5>
-                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၂၆-၃-၂၀၂၆ ရက်နေ့တွင် SC/16323, SC/16324 နှင့် SC/16325 တို့ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
-                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List updates issued on 26 March 2026 under SC/16323, SC/16324, and SC/16325 pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
+                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၂၆-၃-၂၀၂၆ ရက်နေ့တွင် <u>SC/16323</u>, <u>SC/16324</u> နှင့် <u>SC/16325</u> တို့ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
+                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List updates issued on 26 March 2026 under <u>SC/16323</u>, <u>SC/16324</u>, and <u>SC/16325</u> pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
 
                                     <div class="d-flex gap-3 flex-wrap mt-3">
                                         <a href="/downloads/sanctionlist.pdf" download class="read-more">
@@ -262,8 +306,8 @@
                                 </div>
                                 <div class="col-lg-9 col-md-8">
                                     <h5>27-FEB-2026</h5>
-                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၂၇-၂-၂၀၂၆ ရက်နေ့တွင် SC/16306 ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update (မြန်မာနိုင်ငံစာရင်းကောင်စီ အသိပေးကြေညာချက်) အား မျှဝေပါသည်။</h4>
-                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 27 February 2026 under SC/16306 pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253 — Myanmar Accountancy Council Notice.</h4>
+                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၂၇-၂-၂၀၂၆ ရက်နေ့တွင် <u>SC/16306</u> ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update (မြန်မာနိုင်ငံစာရင်းကောင်စီ အသိပေးကြေညာချက်) အား မျှဝေပါသည်။</h4>
+                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 27 February 2026 under <u>SC/16306</u> pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253 — Myanmar Accountancy Council Notice.</h4>
 
                                     <div class="d-flex gap-3 flex-wrap mt-3">
                                         <a href="/downloads/224.pdf" download class="read-more">
@@ -282,16 +326,103 @@
 
                 <!-- EVENTS TAB -->
                 <div v-else-if="category == 'events'" key="events" class="row mt-3 pt-3">
-                    <!-- Event: Celebrating Thadinkyut with smiles, cheers and blessings -->
+                    <!-- Language Toggle -->
+                    <div class="col-lg-12 mb-3 text-end">
+                        <button class="lang-btn" :class="{'active-lang': eventsLanguage == 'my'}" @click="eventsLanguage = 'my'">မြန်မာ</button>
+                        <button class="lang-btn" :class="{'active-lang': eventsLanguage == 'en'}" @click="eventsLanguage = 'en'">English</button>
+                    </div>
+
+                    <!-- Event: Clinic Building Donation Ceremony -->
                     <div class="col-lg-12 mb-4">
                         <div class="event-card-new p-4 shadow-sm rounded" style="background: #fff; border-top: 4px solid #0045b6;">
                             <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-2 mb-2">
-                                <h4 class="fw-bold mb-0" style="color: #0045b6;">Celebrating Thadinkyut with smiles, cheers and blessings</h4>
+                                <h4 class="fw-bold mb-0" style="color: #0045b6;">
+                                    <span v-if="eventsLanguage == 'my'">ဆေးခန်းအဆောက်အအုံ ပေးအပ်လှူဒါန်းပွဲ အမှတ်တရမြင်ကွင်းများ</span>
+                                    <span v-else>Handover & Donation Ceremony of Rural Health Clinic Building</span>
+                                </h4>
                                 <span class="badge bg-light text-primary border px-3 py-2 rounded-pill fw-semibold" style="color: #0045b6 !important; border-color: #0045b6 !important;">
                                     <i class="fa-solid fa-camera me-1"></i> 10 Photos
                                 </span>
                             </div>
-                            <p class="text-muted mb-2" style="font-size: 15px;">The PKF Myanmar team gathered in traditional attire to celebrate the graceful Thadingyut Lighting Festival, sharing gratitude, joyful smiles and heartfelt blessings with our valued partners and mentors.</p>
+                            <p v-if="eventsLanguage == 'my'" class="text-muted mb-2" style="font-size: 15px; line-height: 1.7;">
+                                ဧရာဝတီတိုင်းဒေသကြီး၊ မြောင်းမြခရိုင်၊ မြောင်းမြမြို့နယ်၊ ဒဂုံမေကျေးရွာရှိ ကျေးလက်ကျန်းမာရေးဌာနခွဲ ဆေးပေးခန်းအတွက် Thida & Partners Ltd. နှင့် PKF Myanmar တို့မှ လှူဒါန်းတည်ဆောက်ပေးခဲ့သည့် ဆေးခန်းအဆောက်အအုံကို ဆရာဝန်ကြီး ဒေါက်တာသန်းမင်းထွဋ် (ပင်းတယမီးအိမ်ရှင်) ၏ အလှူခံစီစဉ်မှုဖြင့် ဒေသခံပြည်သူများ၏ ကျန်းမာရေးစောင့်ရှောက်မှုလုပ်ငန်းများအတွက် အထောက်အကူပြုနိုင်ရန် ပေးအပ်လှူဒါန်းခဲ့သည့် မှတ်တမ်းတင်ပုံရိပ်များကို မျှဝေလိုက်ပါသည်။
+                            </p>
+                            <p v-else class="text-muted mb-2" style="font-size: 15px; line-height: 1.7;">
+                                Thida & Partners Ltd. and PKF Myanmar have successfully constructed and handed over a dedicated rural health clinic building for the Sub-Rural Health Center in Dagon May Village, Myaungmya Township, Ayeyarwady Region. Initiated through the charitable arrangement of Dr. Than Min Htut (Pindaya Lantern), this donation provides vital healthcare infrastructure to support the medical well-being of the local rural community.
+                            </p>
+                            <h5 class="text-muted mb-3 small">
+                                <i class="fa-regular fa-calendar me-2" style="color: #0045b6;"></i>24-OCT-2026 
+                                <span class="ms-3 text-muted">
+                                    <i class="fa-solid fa-location-dot me-2" style="color: #0045b6;"></i>Dagon May Village, Myaungmya Township, Ayeyarwady Region
+                                </span>
+                            </h5>
+
+                            <!-- Photos Grid: 3-photo preview by default (Facebook style) -->
+                            <div class="row g-3">
+                                <!-- Photo 1 -->
+                                <div class="col-md-4 col-sm-6">
+                                    <div class="fb-photo-card shadow-sm" @click="openLightbox(clinicImages, 0)">
+                                        <img src="/downloads/events/clinic-donation-10.jpg" alt="PKF Myanmar Team in front of Clinic Signboard">
+                                    </div>
+                                </div>
+
+                                <!-- Photo 2 -->
+                                <div class="col-md-4 col-sm-6">
+                                    <div class="fb-photo-card shadow-sm" @click="openLightbox(clinicImages, 1)">
+                                        <img src="/downloads/events/clinic-donation-7.jpg" alt="Meeting and Handover Gathering with Community Elders">
+                                    </div>
+                                </div>
+
+                                <!-- Photo 3 with +7 Facebook style overlay when collapsed -->
+                                <div class="col-md-4 col-sm-6">
+                                    <div class="fb-photo-card shadow-sm" @click="openLightbox(clinicImages, 2)">
+                                        <img src="/downloads/events/clinic-donation-6.jpg" alt="PKF Myanmar & Partners with Community Leaders at Clinic Handover">
+                                        <div v-if="!showAllClinicPhotos" class="fb-more-overlay">
+                                            <span class="fb-plus-number">+7</span>
+                                            <span class="fb-plus-text"><i class="fa-solid fa-images me-1"></i> More Photos</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Remaining 7 Photos revealed when expanded -->
+                                <template v-if="showAllClinicPhotos">
+                                    <div v-for="(photo, pIdx) in clinicImages.slice(3)" :key="pIdx" class="col-md-4 col-sm-6">
+                                        <div class="fb-photo-card shadow-sm" @click="openLightbox(clinicImages, pIdx + 3)">
+                                            <img :src="photo" :alt="'Clinic Donation Photo ' + (pIdx + 4)">
+                                        </div>
+                                    </div>
+                                </template>
+                            </div>
+
+                            <!-- Expand / Collapse Action Bar -->
+                            <div class="d-flex flex-wrap justify-content-between align-items-center mt-3 pt-2 border-top gap-2">
+                                <small class="text-muted">
+                                    <i class="fa-regular fa-hand-pointer me-1 text-primary"></i> Click on <strong>+7</strong> or any photo to browse with the slider
+                                </small>
+                                <button class="btn-toggle-grid" @click="showAllClinicPhotos = !showAllClinicPhotos">
+                                    <i class="fa-solid me-1" :class="showAllClinicPhotos ? 'fa-compress' : 'fa-grid-2'"></i>
+                                    {{ showAllClinicPhotos ? 'Show 3 Photos Only' : 'Expand All 10 Photos' }}
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Event: Celebrating Thadinkyut with smiles, cheers and blessings -->
+                    <div class="col-lg-12 mb-4">
+                        <div class="event-card-new p-4 shadow-sm rounded" style="background: #fff; border-top: 4px solid #0045b6;">
+                            <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-2 mb-2">
+                                <h4 class="fw-bold mb-0" style="color: #0045b6;">
+                                    <span v-if="eventsLanguage == 'my'">သီတင်းကျွတ်မီးထွန်းပွဲတော် အမှတ်တရမြင်ကွင်းများနှင့် ဂါရဝပြုဆုတောင်းခြင်း</span>
+                                    <span v-else>Celebrating Thadinkyut with smiles, cheers and blessings</span>
+                                </h4>
+                                <span class="badge bg-light text-primary border px-3 py-2 rounded-pill fw-semibold" style="color: #0045b6 !important; border-color: #0045b6 !important;">
+                                    <i class="fa-solid fa-camera me-1"></i> 10 Photos
+                                </span>
+                            </div>
+                            <p v-if="eventsLanguage == 'my'" class="text-muted mb-2" style="font-size: 15px; line-height: 1.7;">
+                                PKF Myanmar မိသားစုဝင်များ မြန်မာ့ရိုးရာဝတ်စုံများဖြင့် သီတင်းကျွတ်မီးထွန်းပွဲတော်ကို ပျော်ရွှင်ကြည်နူးစွာ ဆင်နွှဲခဲ့ကြပြီး မိတ်ဖက်များနှင့် လူကြီးသူမများအား ဂါရဝပြုကန်တော့ကာ မေတ္တာပို့ဆုမွန်ကောင်းများ တောင်းခံခဲ့ကြပါသည်။
+                            </p>
+                            <p v-else class="text-muted mb-2" style="font-size: 15px;">The PKF Myanmar team gathered in traditional attire to celebrate the graceful Thadingyut Lighting Festival, sharing gratitude, joyful smiles and heartfelt blessings with our valued partners and mentors.</p>
                             <h5 class="text-muted mb-3 small">
                                 <i class="fa-regular fa-calendar me-2" style="color: #0045b6;"></i>22-OCT-2026 
                                 <span class="ms-3 text-muted"><i class="fa-solid fa-location-dot me-2" style="color: #0045b6;"></i>PKF Myanmar Office</span>
@@ -350,8 +481,14 @@
                     <!-- Event: Uniform Distribution -->
                     <div class="col-lg-12 mb-4">
                         <div class="event-card-new p-4 shadow-sm rounded" style="background: #fff; border-top: 4px solid #0045b6;">
-                            <h4 class="fw-bold mb-1" style="color: #0045b6;">Staff Uniform Distribution</h4>
-                            <p class="text-muted mb-2" style="font-size: 15px;">PKF Myanmar team gathering for the distribution of new official uniforms, showcasing the blue polo shirts and white corporate branding t-shirts.</p>
+                            <h4 class="fw-bold mb-1" style="color: #0045b6;">
+                                <span v-if="eventsLanguage == 'my'">ဝန်ထမ်း ယူနီဖောင်းဝတ်စုံများ ပေးအပ်ခြင်း</span>
+                                <span v-else>Staff Uniform Distribution</span>
+                            </h4>
+                            <p v-if="eventsLanguage == 'my'" class="text-muted mb-2" style="font-size: 15px;">
+                                PKF Myanmar အဖွဲ့သားများအတွက် အပြာရောင်ရုံးပိုလိုရှပ်နှင့် အဖြူရောင် ကော်ပိုရိတ်အင်္ကျီ ယူနီဖောင်းအသစ်များ ပေးအပ်ဝေငှခြင်း အမှတ်တရမြင်ကွင်းများ။
+                            </p>
+                            <p v-else class="text-muted mb-2" style="font-size: 15px;">PKF Myanmar team gathering for the distribution of new official uniforms, showcasing the blue polo shirts and white corporate branding t-shirts.</p>
                             <h5 class="text-muted mb-4 small">
                                 <i class="fa-regular fa-calendar me-2" style="color: #0045b6;"></i>20-AUG-2026 
                                 <span class="ms-3 text-muted"><i class="fa-solid fa-location-dot me-2" style="color: #0045b6;"></i>PKF Myanmar Office</span>
@@ -373,7 +510,10 @@
                     <!-- Event 1 -->
                     <div class="col-lg-12 mb-4">
                         <div class="event-card-new p-4 shadow-sm rounded" style="background: #fff; border-top: 4px solid #0045b6;">
-                            <h4 class="fw-bold mb-2" style="color: #0045b6;">PKF Gathering with PKF Thailand and PKF Brunei Partners</h4>
+                            <h4 class="fw-bold mb-2" style="color: #0045b6;">
+                                <span v-if="eventsLanguage == 'my'">PKF ထိုင်းနှင့် ဘရူနိုင်း မိတ်ဖက်များနှင့် တွေ့ဆုံဆွေးနွေးပွဲ</span>
+                                <span v-else>PKF Gathering with PKF Thailand and PKF Brunei Partners</span>
+                            </h4>
                             <h5 class="text-muted mb-4 small">
                                 <i class="fa-regular fa-calendar me-2" style="color: #0045b6;"></i>14-JULY-2025 
                                 <span class="ms-3 text-muted"><i class="fa-solid fa-location-dot me-2" style="color: #0045b6;"></i>Kuala Lumpur, Malaysia</span>
@@ -390,7 +530,10 @@
                     <!-- Event 2-->
                     <div class="col-lg-12 mb-4">
                         <div class="event-card-new p-4 shadow-sm rounded" style="background: #fff; border-top: 4px solid #0045b6;">
-                            <h4 class="fw-bold mb-2" style="color: #0045b6;">AMLCFT Training</h4>
+                            <h4 class="fw-bold mb-2" style="color: #0045b6;">
+                                <span v-if="eventsLanguage == 'my'">ငွေကြေးခဝါချမှုနှင့် အကြမ်းဖက်မှုကို ငွေကြေးထောက်ပံ့မှု တိုက်ဖျက်ရေး (AMLCFT) သင်တန်း</span>
+                                <span v-else>AMLCFT Training</span>
+                            </h4>
                             <h5 class="text-muted mb-4 small">
                                 <i class="fa-regular fa-calendar me-2" style="color: #0045b6;"></i>14-JULY-2025 
                                 <span class="ms-3 text-muted"><i class="fa-solid fa-location-dot me-2" style="color: #0045b6;"></i>PKF Myanmar Office</span>
@@ -412,7 +555,10 @@
                     <!-- Event 5-->
                     <div class="col-lg-12 mb-4">
                         <div class="event-card-new p-4 shadow-sm rounded" style="background: #fff; border-top: 4px solid #0045b6;">
-                            <h4 class="fw-bold mb-2" style="color: #0045b6;">Thadingyut traditions at the office: Respect, gratitude, and light</h4>
+                            <h4 class="fw-bold mb-2" style="color: #0045b6;">
+                                <span v-if="eventsLanguage == 'my'">ရုံးတွင်း သီတင်းကျွတ်ရိုးရာ အစဉ်အလာ - ဂါရဝတရား၊ ကျေးဇူးတရားနှင့် မီးထွန်းပွဲ</span>
+                                <span v-else>Thadingyut traditions at the office: Respect, gratitude, and light</span>
+                            </h4>
                             <h5 class="text-muted mb-4 small">
                                 <i class="fa-regular fa-calendar me-2" style="color: #0045b6;"></i>29-OCT-2024 
                                 <span class="ms-3 text-muted"><i class="fa-solid fa-location-dot me-2" style="color: #0045b6;"></i>PKF Myanmar Office</span>
@@ -434,7 +580,10 @@
                     <!-- Event 4-->
                     <div class="col-lg-12 mb-4">
                         <div class="event-card-new p-4 shadow-sm rounded" style="background: #fff; border-top: 4px solid #0045b6;">
-                            <h4 class="fw-bold mb-2" style="color: #0045b6;">Asia Pacific Gathering</h4>
+                            <h4 class="fw-bold mb-2" style="color: #0045b6;">
+                                <span v-if="eventsLanguage == 'my'">အာရှ-ပစိဖိတ် ဒေသဆိုင်ရာ မိတ်ဖက်များ တွေ့ဆုံပွဲ</span>
+                                <span v-else>Asia Pacific Gathering</span>
+                            </h4>
                             <h5 class="text-muted mb-4 small">
                                 <i class="fa-regular fa-calendar me-2" style="color: #0045b6;"></i>25-JULY-2024 
                                 <span class="ms-3 text-muted"><i class="fa-solid fa-location-dot me-2" style="color: #0045b6;"></i>Bangkok, Thailand</span>
@@ -456,8 +605,14 @@
                     <!-- Event 3-->
                     <div class="col-lg-12 mb-4">
                         <div class="event-card-new p-4 shadow-sm rounded" style="background: #fff; border-top: 4px solid #0045b6;">
-                            <h4 class="fw-bold mb-1" style="color: #0045b6;">A proud moment from the Myanmar Commerce Fair 2018</h4>
-                            <p class="text-muted mb-2" style="font-size: 15px;">Awarding the Certificate of Appreciation to Thida & Partners Ltd. and PKF Myanmar Ltd. for their invaluable contribution as Silver Sponsors.</p>
+                            <h4 class="fw-bold mb-1" style="color: #0045b6;">
+                                <span v-if="eventsLanguage == 'my'">Myanmar Commerce Fair 2018 ဂုဏ်ပြုမှတ်တမ်းလွှာ လက်ခံရယူခြင်း</span>
+                                <span v-else>A proud moment from the Myanmar Commerce Fair 2018</span>
+                            </h4>
+                            <p v-if="eventsLanguage == 'my'" class="text-muted mb-2" style="font-size: 15px;">
+                                Myanmar Commerce Fair 2018 တွင် Thida & Partners Ltd. နှင့် PKF Myanmar Ltd. တို့မှ Silver Sponsors အဖြစ် တက်ကြွစွာ ပါဝင်ကူညီလှူဒါန်းခဲ့မှုအတွက် ဂုဏ်ပြုမှတ်တမ်းလွှာ လက်ခံရယူခဲ့သည့် အမှတ်တရမြင်ကွင်း။
+                            </p>
+                            <p v-else class="text-muted mb-2" style="font-size: 15px;">Awarding the Certificate of Appreciation to Thida & Partners Ltd. and PKF Myanmar Ltd. for their invaluable contribution as Silver Sponsors.</p>
                             <h5 class="text-muted mb-4 small">
                                 <i class="fa-regular fa-calendar me-2" style="color: #0045b6;"></i>2018 
                                 <span class="ms-3 text-muted"><i class="fa-solid fa-location-dot me-2" style="color: #0045b6;"></i>Myanmar Commerce Fair</span>
@@ -523,11 +678,26 @@ import { onMounted, onUnmounted, watch, ref } from 'vue'
         setup() {
             let category = ref('news')
             let newsLanguage = ref('en')
+            let eventsLanguage = ref('en')
             
             let isLightboxOpen = ref(false)
             let currentImageIndex = ref(0)
             let eventImages = ref([])
             let showAllThadinkyutPhotos = ref(false)
+            let showAllClinicPhotos = ref(false)
+
+            const clinicImages = [
+                '/downloads/events/clinic-donation-10.jpg',
+                '/downloads/events/clinic-donation-7.jpg',
+                '/downloads/events/clinic-donation-6.jpg',
+                '/downloads/events/clinic-donation-2.jpg',
+                '/downloads/events/clinic-donation-3.jpg',
+                '/downloads/events/clinic-donation-8.jpg',
+                '/downloads/events/clinic-donation-1.jpg',
+                '/downloads/events/clinic-donation-9.jpg',
+                '/downloads/events/clinic-donation-4.jpg',
+                '/downloads/events/clinic-donation-5.jpg',
+            ]
 
             const thadingyutImages = [
                 '/downloads/events/thadingyut-2026-1.jpg',
@@ -573,7 +743,7 @@ import { onMounted, onUnmounted, watch, ref } from 'vue'
                 }
             }
 
-            watch([category, newsLanguage], () => {
+            watch(category, () => {
                 window.scrollTo(0,0);
             })
             onMounted(() => {
@@ -587,11 +757,14 @@ import { onMounted, onUnmounted, watch, ref } from 'vue'
             return { 
                 category, 
                 newsLanguage, 
+                eventsLanguage,
                 isLightboxOpen, 
                 currentImageIndex, 
                 eventImages, 
                 thadingyutImages,
                 showAllThadinkyutPhotos,
+                clinicImages,
+                showAllClinicPhotos,
                 openLightbox, 
                 closeLightbox, 
                 prevImage, 
@@ -949,6 +1122,13 @@ import { onMounted, onUnmounted, watch, ref } from 'vue'
         font-weight: 600;
         line-height: 1.6;
         margin-bottom: 10px;
+    }
+    .event-card-new h4 u {
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        text-decoration-thickness: 2px;
+        font-weight: 700;
+        color: #0045b6;
     }
     .event-card-new p {
         font-size: 15px;
