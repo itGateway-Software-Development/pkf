@@ -33,6 +33,28 @@
                         <button class="lang-btn" :class="{'active-lang': newsLanguage == 'en'}" @click="newsLanguage = 'en'">English</button>
                     </div>
 
+                    <!-- News Card 15 — SC/16515 (20 November 2026) -->
+                    <div class="col-lg-12 mb-4">
+                        <div class="event-card-new">
+                            <div class="row">
+                                <div class="col-lg-3 col-md-4 mb-3">
+                                    <img src="../assets/images/newspaper.jpg" alt="UN SC/16515 Sanctions List">
+                                </div>
+                                <div class="col-lg-9 col-md-8">
+                                    <h5>20-NOVEMBER-2026</h5>
+                                    <h4 v-if="newsLanguage == 'my'">ကုလသမဂ္ဂလုံခြုံရေးကောင်စီ ဆုံးဖြတ်ချက်အမှတ် ၁၂၆၇၊ ၁၉၈၉ နှင့် ၂၂၅၃ တို့ဖြင့် ၂၀-၁၁-၂၀၂၆ ရက်နေ့တွင် <u>SC/16515</u> ဖြင့် ထုတ်ပြန်ထားသည့် UNSCR Sanction list update အား မျှဝေပါသည်။</h4>
+                                    <h4 v-if="newsLanguage == 'en'">Sharing the UNSCR Sanctions List update issued on 20 November 2026 under <u>SC/16515</u> pursuant to United Nations Security Council Resolutions 1267, 1989, and 2253.</h4>
+
+                                    <div class="d-flex gap-3 flex-wrap mt-3">
+                                        <a href="https://press.un.org/en/2026/sc16515.doc.htm" target="_blank" rel="noopener" class="read-more">
+                                            <i class="fa-solid fa-up-right-from-square me-2"></i>View UN Press Release
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- News Card 14 — SC/16512 (16 November 2026) -->
                     <div class="col-lg-12 mb-4">
                         <div class="event-card-new">
@@ -1122,10 +1144,11 @@ import { onMounted, onUnmounted, watch, ref } from 'vue'
         padding: 5px 10px;
     }
     .event-card-new {
-        background: #f7f7f7;
+        background: #fff;
         border-radius: 10px;
         padding: 20px;
-        border-left: 5px solid #0045b6;
+        border-top: 4px solid #0045b6;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.07);
     }
     .event-card-new img {
         width: 100%;
